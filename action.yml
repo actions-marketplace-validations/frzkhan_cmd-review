@@ -68,7 +68,7 @@ inputs:
   cli_version:
     description: Version of the command-code npm package to install.
     required: false
-    default: "1.94.0"
+    default: "1.99.0"
 
 outputs:
   status:
